@@ -1,0 +1,10 @@
+﻿{
+	"name": "Timed_SeeS_Chest",
+	"version_number": "1.0.1",
+	"website_url": "",
+	"description": "Completing the Timed Security Chest sidequest awards you five extra Fuel Cells. Configurable!",
+	"dependencies": [
+		"bbepis-BepInExPack-5.4.2121",
+		"RiskofThunder-HookGenPatcher-1.2.9"
+	]
+}
